@@ -1,0 +1,27 @@
+name: r-baselines
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - r-base==4.5.3
+
+  # Baseline R
+  - r-mice==3.19.0
+  - r-rpart==4.1.27
+  - r-missforest==1.6.1
+  - r-rphylopars==0.3.10
+
+  # Phylogeny and dependencies of the source packages in r-data-dependencies.R
+  - r-ape==5.8_1
+  - r-phytools==2.5_2
+  - r-assertthat==0.2.1
+  - r-digest==0.6.39
+
+  # Runtime GNU
+  - libgcc-ng
+  - libstdcxx-ng>=12
+
+variables:
+  RPY2_CFFI_MODE: "ABI"

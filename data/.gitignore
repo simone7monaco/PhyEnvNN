@@ -1,0 +1,14 @@
+# The release includes the analytical workbook and raster location notes.
+*
+!/.gitignore
+!/Ferns/
+!/Ferns/FernTraits.xlsx
+!/Ferns/Distribution layers/
+!/Ferns/Distribution layers/README.md
+!/Ferns/Complete layers/
+!/Ferns/Complete layers/Climatic layers/
+!/Ferns/Complete layers/Climatic layers/README.md
+!/Ferns/Complete layers/Soil NZ layers/
+!/Ferns/Complete layers/Soil NZ layers/README.md
+!/Ferns/Complete layers/population density and elevation layer/
+!/Ferns/Complete layers/population density and elevation layer/README.md
